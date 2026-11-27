@@ -14,6 +14,7 @@
     "@splinetool/react-spline": "^4.2.0",
     "@splinetool/runtime": "^2.0.183",
     "@tailwindcss/vite": "^4.3.5",
+    "@vercel/analytics": "^2.0.1",
     "bootstrap": "^5.3.8",
     "bootstrap-icons": "^1.13.2",
     "framer-motion": "^14.2.0",
